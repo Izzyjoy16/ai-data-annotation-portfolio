@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>4779798</id>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-11-30 08:23:32.244424+00:00</created>
+      <updated>2026-11-30 08:58:32.206998+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4775461</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>https://app.cvat.ai/api/jobs/4779798/dataset/export/api/jobs/4779798</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>amusanjoy095@gmail.com</username>
+        <email>amusanjoy095@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>mug</name>
+          <color>#4020a0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>smartphone</name>
+          <color>#e055ab</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>banana</name>
+          <color>#80c080</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>key</name>
+          <color>#9a157f</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>notebook</name>
+          <color>#26ded3</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-11-30 09:00:14.926193+00:00</dumped>
+  </meta>
+  <image id="0" name="five_objects_topdown.png" width="1920" height="1080">
+    <box label="mug" source="manual" occluded="0" xtl="142.17" ytl="179.87" xbr="617.36" ybr="556.86" z_order="0">
+    </box>
+    <box label="smartphone" source="manual" occluded="0" xtl="313.24" ytl="636.05" xbr="975.34" ybr="971.86" z_order="0">
+    </box>
+    <box label="banana" source="manual" occluded="0" xtl="715.57" ytl="135.52" xbr="1314.32" ybr="439.64" z_order="0">
+    </box>
+    <box label="key" source="manual" occluded="0" xtl="1041.87" ytl="620.21" xbr="1596.27" ybr="1003.54" z_order="0">
+    </box>
+    <box label="notebook" source="manual" occluded="0" xtl="1444.20" ytl="65.82" xbr="1859.21" ybr="598.04" z_order="0">
+    </box>
+  </image>
+</annotations>
